@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM TWO</title>
+</head>
+<body>
+    <h1>Job Application</h1>
+    <form>
+        <label for="Name">Enter your name:<br></name:br></label>
+        <br>
+        <input type="text" id="Name">
+        <br>
+        <br>
+        <label for="Email">Email: <br></label>
+        <input type="text" id="Email">
+        <br>
+        <br>
+        <label for="Phone">Phone no: <br></label>
+        <input type="tel" id="Phone" name="phone no">
+        <br>
+        <br>
+        <label for="fileupload">Resume: <br> </label>
+        <input type="file" name="fileupload" id="fileupload">
+        <br><br>
+        <label for="counter">Experience (in years):</label>
+        
+        <input type="number" name="counetr" id="counter" min="0" max="50">
+        <br>
+        <br>
+        <hr>
+        <fieldset>
+            <legend>Skills</legend>
+            <label for="checkbox1">HTML</label>
+             <input type="checkbox" name="checkbox" id="checkbox1">
+             <br>
+             <label for="checkbox2">CSS</label>
+             <input type="checkbox" name="checkbox" id="checkbox2"></input>
+             <br>
+             <label for="checkbox3">javascript</label>
+             <input type="checkbox" name="checkbox" id="checkbox3">
+        </fieldset>
+        <br>
+        <br>
+        <label for="EducationType">Highest Education</label>
+        <select name="EducationType" id="EducationType">
+            <option value="a">A</option>
+            <option value="b">B</option>
+            <option value="c">C</option>
+            <option value="d">D</option>
+            <option value="e">E</option>
+        </select>
+        <br>
+        <br>
+        <fieldset>
+            <legend>Availability</legend>
+            <br>
+            <label for="radio1">Full time</label>
+            <input type="radio" name="radio" id="radio1">
+            <br><br>
+            <label for="radio2">half time</label>
+            <input type="radio" name="radio" id="radio2">
+        </fieldset>
+        <br>
+        <br>
+        <label for="textarea1">Enter your opinion</label>
+        <br>
+<textarea name="textarea1" id="textarea1" cols="30" rows="10"></textarea>
+
+<br>
+<br>
+<button type="submit">Submit</button>
+
+
+    </form>
+</body>
+</html>
